@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>W0rd</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<canvas id="bg"></canvas>
+<header class="glass"><h1 id="logo">W0rd</h1><div class="auth" id="chip"></div></header>
+<main>
+<section id="wp">
+<div class="tb"><span class="wi">W</span><input id="dt" aria-label="Document name"><span id="sd" class="muted">Saved</span><span class="sp"></span><span class="pill">Editing</span></div>
+<nav class="tabs2"><button class="tab" data-t="File">File</button><button class="tab on" data-t="Home">Home</button><button class="tab" data-t="Insert">Insert</button><button class="tab" data-t="View">View</button></nav>
+<div class="ribbon">
+<div class="rib" data-t="File" hidden><button id="nw2">New</button><button id="sv">Save</button><button id="ld">Load</button><input type="file" id="fl" accept=".html,.txt" hidden></div>
+<div class="rib" data-t="Home">
+<button data-c="undo" title="Undo">&#8630;</button><button data-c="redo" title="Redo">&#8631;</button><i class="dv"></i>
+<select id="ff" title="Font"><option>Aptos</option><option>Calibri</option><option>Georgia</option><option>Courier New</option><option>Arial</option><option>Times New Roman</option></select>
+<select id="fs" title="Font size"><option>8</option><option>9</option><option>10</option><option>11</option><option selected>12</option><option>14</option><option>16</option><option>18</option><option>20</option><option>24</option><option>28</option><option>36</option></select>
+<button id="gu" title="Bigger">A&#710;</button><button id="gd" title="Smaller">A&#711;</button><i class="dv"></i>
+<button data-c="bold"><b>B</b></button><button data-c="italic"><i>I</i></button><button data-c="underline"><u>U</u></button><button data-c="strikeThrough"><s>S</s></button>
+<label title="Highlight">&#9998;<input type="color" id="hc" value="#ffd84d"></label><label title="Text colour">A<input type="color" id="fc" value="#ff3b30"></label><i class="dv"></i>
+<button data-c="insertUnorderedList" title="Bullets">&#8226; List</button><button data-c="insertOrderedList" title="Numbering">1. List</button><button data-c="outdent">&#8676;</button><button data-c="indent">&#8677;</button><i class="dv"></i>
+<button data-c="justifyLeft">Left</button><button data-c="justifyCenter">Center</button><button data-c="justifyRight">Right</button><button data-c="justifyFull">Justify</button><i class="dv"></i>
+<div class="styles"><button data-b="p">Normal</button><button data-b="div">No Spacing</button><button data-b="h1" class="h1b">Heading 1</button></div><i class="dv"></i>
+<button id="fd">Find</button></div>
+<div class="rib" data-t="Insert" hidden><button data-c="insertHorizontalRule">Line</button><button id="id">Today's date</button></div>
+<div class="rib" data-t="View" hidden><label>Zoom <select id="zm"><option value="0.8">80%</option><option value="1" selected>100%</option><option value="1.2">120%</option><option value="1.5">150%</option></select></label><button id="pg">Light / dark page</button></div>
+</div>
+<div class="desk"><div id="ed" contenteditable="true" spellcheck="true"></div></div>
+<div class="status"><span><span id="wc">0</span> words</span><span><span id="cc">0</span> characters</span><span>Auto-saved in this browser</span></div>
+</section>
+
+<section class="auth glass" id="prof"><h2>Your profile</h2><div id="dash" class="stats"></div>
+<div class="xp"><div id="xpb"></div></div><p class="muted" id="xpt"></p>
+<div class="row"><button class="btn" id="daily"></button><button class="btn" id="fact">Random fact</button><button class="btn" id="wheel">Lucky wheel (20 coins)</button></div></section>
+
+<section class="glass" id="adm"><h2>Admin panel</h2>
+<form id="af" class="row"><input id="nu" placeholder="New username" autocomplete="off"><input id="np" placeholder="Password" autocomplete="off"><button class="btn" type="submit">Add user</button></form>
+<table id="utb"><tbody id="ul"></tbody></table>
+<p class="muted">New users are saved in this browser. To make them work on other devices, download users.js and replace the old file in your site folder.</p>
+<button class="btn" id="dl">Download users.js</button></section>
+<section class="auth glass" id="arc"><h2>W0rd Arcade</h2><div class="tabs" id="tabs"></div><div id="stage"></div></section>
+<section class="auth glass" id="ach"><h2>Achievements <span id="ac" class="muted"></span></h2><div id="agrid"></div></section>
+</main>
+<button id="adv">Advanced</button>
+<div id="modal"><form class="glass" id="lf"><h2>Sign in</h2><input id="u" placeholder="Username" autocomplete="username"><input id="p" type="password" placeholder="Password" autocomplete="current-password"><p id="err"></p><div class="row"><button class="btn" type="submit">Login</button><button class="btn ghost" type="button" id="cl">Cancel</button></div></form></div>
+<div id="toasts"></div>
+<script src="users.js"></script>
+<script src="script.js"></script></body></html>
